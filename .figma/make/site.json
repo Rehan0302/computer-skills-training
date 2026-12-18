@@ -1,0 +1,10 @@
+{
+  "description": "Build practical digital literacy skills with guided lessons, interactive learning activities, and progress tracking for everyday technology use.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
